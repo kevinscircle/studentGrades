@@ -1,0 +1,14 @@
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/bin/Debug/net10.0/studentGrades
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/bin/Debug/net10.0/studentGrades.deps.json
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/bin/Debug/net10.0/studentGrades.runtimeconfig.json
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/bin/Debug/net10.0/studentGrades.dll
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/bin/Debug/net10.0/studentGrades.pdb
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/studentGrades.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/studentGrades.AssemblyInfoInputs.cache
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/studentGrades.AssemblyInfo.cs
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/studentGrades.csproj.CoreCompileInputs.cache
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/studentGrades.dll
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/refint/studentGrades.dll
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/studentGrades.pdb
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/studentGrades.genruntimeconfig.cache
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/ref/studentGrades.dll
