@@ -12,3 +12,4 @@
 /Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/studentGrades.pdb
 /Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/studentGrades.genruntimeconfig.cache
 /Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/ref/studentGrades.dll
+/Users/kevinreyes/Developer/code playground /C#/studentGrades/obj/Debug/net10.0/studentGrades.sourcelink.json
